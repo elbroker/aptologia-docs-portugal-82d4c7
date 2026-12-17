@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal — Aptología (718 estudios)
+# Estudios de vivienda: Portugal — Aptología (719 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -160,6 +160,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Baião (Portugal) vs Pilar (Argentina): Pilar (Argentina) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-baiao-pt-vs-pilar-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-baiao-pt-vs-pilar-ar>
 - [Venta en Baião (Portugal) vs San Isidro (Argentina): San Isidro (Argentina) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-baiao-pt-vs-san-isidro-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-baiao-pt-vs-san-isidro-ar>
 - [Venta en Baião (Portugal) vs Trofa (Portugal): Trofa (Portugal) es 2,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-baiao-vs-trofa.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-baiao-vs-trofa>
+- [Venta en Barcelos (Portugal) vs Bogotá (Colombia): Barcelos (Portugal) es 2,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-barcelos-pt-vs-bogota-co.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-barcelos-pt-vs-bogota-co>
 - [Venta en Barcelos (Portugal) vs Florencio Varela (Argentina): Barcelos (Portugal) es 3,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-barcelos-pt-vs-florencio-varela-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-barcelos-pt-vs-florencio-varela-ar>
 - [Venta en Barcelos (Portugal) vs La Plata (Argentina): Barcelos (Portugal) es 3,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-barcelos-pt-vs-la-plata-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-barcelos-pt-vs-la-plata-ar>
 - [Venta en Barcelos (Portugal) vs Melilla (España): Barcelos (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-barcelos-pt-vs-melilla-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-barcelos-pt-vs-melilla-es>
