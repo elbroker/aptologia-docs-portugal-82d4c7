@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal — Aptología (1322 estudios)
+# Estudios de vivienda: Portugal — Aptología (1323 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -81,6 +81,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Alenquer (Portugal) vs Óbidos (Portugal): Óbidos (Portugal) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-alenquer-vs-obidos.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-alenquer-vs-obidos>
 - [Venta en Almada (Portugal) vs Amiens (Francia): Almada (Portugal) es 2,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-almada-pt-vs-amiens-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-almada-pt-vs-amiens-fr>
 - [Venta en Almada (Portugal) vs Barcelona (España): Barcelona (España) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-almada-pt-vs-barcelona-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-almada-pt-vs-barcelona-es>
+- [Venta en Almada (Portugal) vs Beja (Portugal): Almada (Portugal) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-almada-vs-beja.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-almada-vs-beja>
 - [Venta en Almada (Portugal) vs Bordeaux (Francia): Almada (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-almada-pt-vs-bordeaux-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-almada-pt-vs-bordeaux-fr>
 - [Venta en Almada (Portugal) vs Cannes (Francia): Cannes (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-almada-pt-vs-cannes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-almada-pt-vs-cannes-fr>
 - [Venta en Almada (Portugal) vs Donostia - San Sebastián (España): Donostia - San Sebastián (España) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-almada-pt-vs-donostia-san-sebastian-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-almada-pt-vs-donostia-san-sebastian-es>
