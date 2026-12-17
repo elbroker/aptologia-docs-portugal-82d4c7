@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal — Aptología (1321 estudios)
+# Estudios de vivienda: Portugal — Aptología (1322 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -131,6 +131,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Amarante (Portugal) vs Canoas (Brasil): Amarante (Portugal) es 3,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-amarante-pt-vs-canoas-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-amarante-pt-vs-canoas-br>
 - [Venta en Amarante (Portugal) vs Chartres (Francia): Amarante (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-amarante-pt-vs-chartres-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-amarante-pt-vs-chartres-fr>
 - [Venta en Amarante (Portugal) vs Loulé (Portugal): Loulé (Portugal) es 2,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-amarante-vs-loule.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-amarante-vs-loule>
+- [Venta en Amarante (Portugal) vs Madrid (España): Madrid (España) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-amarante-pt-vs-madrid-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-amarante-pt-vs-madrid-es>
 - [Venta en Amarante (Portugal) vs Montevideo (Uruguay): Amarante (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-amarante-pt-vs-montevideo-uy.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-amarante-pt-vs-montevideo-uy>
 - [Venta en Amarante (Portugal) vs Neuquén (Argentina): Amarante (Portugal) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-amarante-pt-vs-neuquen-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-amarante-pt-vs-neuquen-ar>
 - [Venta en Amarante (Portugal) vs Oliveira de Azeméis (Portugal): Amarante (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-amarante-vs-oliveira-de-azemeis.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-amarante-vs-oliveira-de-azemeis>
