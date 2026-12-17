@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal — Aptología (1969 estudios)
+# Estudios de vivienda: Portugal — Aptología (1970 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -667,6 +667,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Cascais (Portugal) vs La Matanza (Argentina): Cascais (Portugal) es 15,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-cascais-pt-vs-la-matanza-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cascais-pt-vs-la-matanza-ar>
 - [Venta en Cascais (Portugal) vs Las Toninas (Argentina): Cascais (Portugal) es 33,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-cascais-pt-vs-las-toninas-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cascais-pt-vs-las-toninas-ar>
 - [Venta en Cascais (Portugal) vs Nice (Francia): Cascais (Portugal) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-cascais-pt-vs-nice-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cascais-pt-vs-nice-fr>
+- [Venta en Cascais (Portugal) vs Paraná (Argentina): Cascais (Portugal) es 18,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-cascais-pt-vs-parana-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cascais-pt-vs-parana-ar>
 - [Venta en Cascais (Portugal) vs Puchuncaví (Chile): Cascais (Portugal) es 2,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-cascais-pt-vs-puchuncavi-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cascais-pt-vs-puchuncavi-cl>
 - [Venta en Castelo Branco (Portugal) vs Caxias do Sul (Brasil): Caxias do Sul (Brasil) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-castelo-branco-pt-vs-caxias-do-sul-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-castelo-branco-pt-vs-caxias-do-sul-br>
 - [Venta en Castelo Branco (Portugal) vs Ceilândia (Brasil): Castelo Branco (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-castelo-branco-pt-vs-ceilandia-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-castelo-branco-pt-vs-ceilandia-br>
