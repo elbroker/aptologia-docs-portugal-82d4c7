@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal — Aptología (1317 estudios)
+# Estudios de vivienda: Portugal — Aptología (1318 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1034,6 +1034,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Ourém (Portugal) vs Ourense (España): Ourém (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-82d4c7.readthedocs.io/es/latest/comparar-venta-ourem-pt-vs-ourense-es) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourem-pt-vs-ourense-es>
 - [Venta en Ourém (Portugal) vs Oviedo (España): Ourém (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-82d4c7.readthedocs.io/es/latest/comparar-venta-ourem-pt-vs-oviedo-es) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourem-pt-vs-oviedo-es>
 - [Venta en Ourém (Portugal) vs Port Moody (Canadá): Port Moody (Canadá) es 2,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-82d4c7.readthedocs.io/es/latest/comparar-venta-ourem-pt-vs-port-moody-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourem-pt-vs-port-moody-ca>
+- [Venta en Ourém (Portugal) vs Saint-Nazaire (Francia): Ourém (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-82d4c7.readthedocs.io/es/latest/comparar-venta-ourem-pt-vs-saint-nazaire-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourem-pt-vs-saint-nazaire-fr>
 - [Venta en Ourém (Portugal) vs Santiago do Cacém (Portugal): Santiago do Cacém (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-82d4c7.readthedocs.io/es/latest/comparar-venta-ourem-vs-santiago-do-cacem) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourem-vs-santiago-do-cacem>
 - [Venta en Ourém (Portugal) vs Ubatuba (Brasil): Ourém (Portugal) es 2,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-82d4c7.readthedocs.io/es/latest/comparar-venta-ourem-pt-vs-ubatuba-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourem-pt-vs-ubatuba-br>
 - [Venta en Ourém (Portugal) vs Villa Alemana (Chile): Ourém (Portugal) es 2,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-82d4c7.readthedocs.io/es/latest/comparar-venta-ourem-pt-vs-villa-alemana-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourem-pt-vs-villa-alemana-cl>
