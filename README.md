@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal — Aptología (1323 estudios)
+# Estudios de vivienda: Portugal — Aptología (1324 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1311,6 +1311,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Ílhavo (Portugal) vs Port Moody (Canadá): Port Moody (Canadá) es 1,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-82d4c7.readthedocs.io/es/latest/comparar-venta-ilhavo-pt-vs-port-moody-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ilhavo-pt-vs-port-moody-ca>
 - [Venta en Ílhavo (Portugal) vs Praia Grande (Brasil): Ílhavo (Portugal) es 5,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-82d4c7.readthedocs.io/es/latest/comparar-venta-ilhavo-pt-vs-praia-grande-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ilhavo-pt-vs-praia-grande-br>
 - [Venta en Ílhavo (Portugal) vs Santos (Brasil): Ílhavo (Portugal) es 3,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-82d4c7.readthedocs.io/es/latest/comparar-venta-ilhavo-pt-vs-santos-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ilhavo-pt-vs-santos-br>
+- [Venta en Ílhavo (Portugal) vs Troyes (Francia): Ílhavo (Portugal) es 3,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-82d4c7.readthedocs.io/es/latest/comparar-venta-ilhavo-pt-vs-troyes-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ilhavo-pt-vs-troyes-fr>
 - [Venta en Ílhavo (Portugal) vs Villa Robles (Argentina): Ílhavo (Portugal) es 1,7 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-82d4c7.readthedocs.io/es/latest/comparar-venta-ilhavo-pt-vs-villa-robles-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ilhavo-pt-vs-villa-robles-ar>
 - [Venta en Óbidos (Portugal) vs Ostende (Bélgica): Óbidos (Portugal) es 2,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-82d4c7.readthedocs.io/es/latest/comparar-venta-obidos-pt-vs-ostende-be) — estudio: <https://www.aptologia.com/estudios/comparar-venta-obidos-pt-vs-ostende-be>
 - [Venta en Óbidos (Portugal) vs Ourém (Portugal): Óbidos (Portugal) es 2,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-portugal-82d4c7.readthedocs.io/es/latest/comparar-venta-obidos-vs-ourem) — estudio: <https://www.aptologia.com/estudios/comparar-venta-obidos-vs-ourem>
